@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mia's Grand Bash | DIVI - A Digital Invitation</title>
+    <meta name="description" content="You're Invited to an Unforgettable Celebration! Hover to Open the Celebration.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' enable-background='new 0 0 24 24' height='24px' viewBox='0 0 24 24' width='24px' fill='%239d00ff'><g><rect fill='none' height='24' width='24'/></g><g><path d='M20,12l-1.39,1.39C18.22,13.78,17.71,14,17.17,14h-1.34c-0.54,0-1.05,0.22-1.44,0.61L13.78,16c-0.78,0.78-1.84,1.21-2.95,1.21 c-1.09,0-2.13-0.42-2.91-1.19L6.5,14.61C6.11,14.22,5.6,14,5.06,14H3v-2h2.06c0.55,0,1.05-0.22,1.44-0.61l1.42-1.41 C8.69,9.21,9.75,8.78,10.86,8.79c1.09,0,2.13,0.42,2.91,1.19l1.42,1.41C15.58,11.78,16.09,12,16.63,12H18v-2h-1.37 c-0.54,0-1.05-0.22-1.44-0.61L13.78,8C13,7.22,11.94,6.79,10.83,6.79C9.74,6.79,8.7,7.21,7.92,7.98L6.5,9.39 C6.11,9.78,5.6,10,5.06,10H3V8h2.06c1.09,0,2.13-0.42,2.91-1.19l1.42-1.41c0.78-0.78,1.84-1.21,2.95-1.21 c1.09,0,2.13,0.42,2.91,1.19l1.42,1.41c0.39,0.39,0.9,0.61,1.44,0.61H20V12z M17.17,16h1.34c0.54,0,1.05-0.22,1.44-0.61L21.36,14 l0.71,0.71l-1.41,1.42c-0.78,0.78-1.84,1.21-2.95,1.21h-1.34c-1.09,0-2.13-0.42-2.91-1.19l-1.42-1.41 C11.66,14.35,11.16,14.13,10.63,14h-1.34c-0.54,0-1.05,0.22-1.44,0.61L6.44,16l-0.71-0.71l1.41-1.42c0.78-0.78,1.84-1.21,2.95-1.21 h1.34c1.09,0,2.13,0.42,2.91,1.19l1.42,1.41C16.15,15.65,16.65,15.87,17.17,16z'/></g></svg>">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="particles-container"></div>
+    
+    <nav class="glass-nav">
+        <div class="logo">
+            <span class="material-icons-outlined" style="color: var(--accent-purple); font-size: 28px; vertical-align: middle;">stream</span>
+            DIVI
+        </div>
+        <button id="music-toggle" class="btn-icon" aria-label="Toggle background music"><i class="fas fa-music"></i></button>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-front">
+                    <p class="tagline">Hover to Open</p>
+                    <div class="seal">M</div>
+                </div>
+                <div class="envelope-back"></div>
+                
+                <div class="card glassmorphism">
+                    <h1 class="card-title">Mia's Grand Bash 🎉</h1>
+                    <p class="card-subtitle">You're Invited to an Unforgettable Celebration</p>
+                    <div class="countdown" id="countdown">
+                        <div><span id="days">00</span><small>Days</small></div>
+                        <div><span id="hours">00</span><small>Hrs</small></div>
+                        <div><span id="mins">00</span><small>Min</small></div>
+                        <div><span id="secs">00</span><small>Sec</small></div>
+                    </div>
+                    <a href="#details" class="btn-glow mt-4">See Details</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-sections hidden" id="main-content">
+        <!-- Event Details -->
+        <section id="details" class="section-container fade-up">
+            <h2 class="section-title">Event Details</h2>
+            <div class="glass-card flex-row highlight-card">
+                <div class="detail-item">
+                    <i class="fas fa-calendar-alt neon-icon"></i>
+                    <h3>Date</h3>
+                    <p>Saturday, October 25th 2026</p>
+                </div>
+                <div class="separator"></div>
+                <div class="detail-item">
+                    <i class="fas fa-clock neon-icon"></i>
+                    <h3>Time</h3>
+                    <p>7:00 PM - Late</p>
+                </div>
+                <div class="separator"></div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt neon-icon"></i>
+                    <h3>Venue</h3>
+                    <p>The Starlight Lounge<br>123 Neon Avenue, Party City</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Party Highlights -->
+        <section id="highlights" class="section-container fade-up">
+            <h2 class="section-title">Party Highlights</h2>
+            <div class="bubble-grid">
+                <div class="bubble glassmorphism">
+                    <i class="fas fa-music"></i>
+                    <span>Live DJ</span>
+                </div>
+                <div class="bubble glassmorphism">
+                    <i class="fas fa-cocktail"></i>
+                    <span>Open Bar</span>
+                </div>
+                <div class="bubble glassmorphism">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Arcade Games</span>
+                </div>
+                <div class="bubble glassmorphism">
+                    <i class="fas fa-camera"></i>
+                    <span>Photo Booth</span>
+                </div>
+                <div class="bubble glassmorphism">
+                    <i class="fas fa-gift"></i>
+                    <span>Surprises</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-container fade-up">
+            <h2 class="section-title">Sneak Peek</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item glassmorphism"><img src="assets/party_photo_1.png" alt="Party Setup" loading="lazy"></div>
+                <div class="gallery-item glassmorphism"><img src="assets/party_photo_2.png" alt="Birthday Cake" loading="lazy"></div>
+                <div class="gallery-item glassmorphism"><img src="assets/party_photo_3.png" alt="Dance Floor" loading="lazy"></div>
+            </div>
+        </section>
+
+        <!-- Wishes & RSVP -->
+        <div class="dual-sections">
+            <!-- Wishes Board -->
+            <section id="wishes" class="section-container half-width fade-up">
+                <h2 class="section-title">Wishes Board</h2>
+                <div class="wishes-container glassmorphism">
+                    <div class="wish-bubble">Can't wait to celebrate! 🎉 - Alex</div>
+                    <div class="wish-bubble right">So excited for this! 💖 - Jamie</div>
+                    <div class="wish-bubble">Gonna be the best party ever! 🔥 - Sam</div>
+                    <form class="wish-form" id="wishForm">
+                        <input type="text" placeholder="Leave a message..." required class="glass-input">
+                        <button type="submit" class="btn-glow-small" aria-label="Send wish"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- RSVP Section -->
+            <section id="rsvp" class="section-container half-width fade-up">
+                <h2 class="section-title">RSVP</h2>
+                <div class="glass-card rsvp-card">
+                    <form id="rsvpForm">
+                        <div class="input-group">
+                            <input type="text" id="name" required class="glass-input">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required class="glass-input">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="input-group radio-group">
+                            <label>Will you attend?</label>
+                            <div class="radio-options">
+                                <label class="radio-glass"><input type="radio" name="attending" value="yes" checked> <span class="custom-radio"></span> Yes, ready to party!</label>
+                                <label class="radio-glass"><input type="radio" name="attending" value="no"> <span class="custom-radio"></span> Sadly, I'll miss it.</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-glow full-width">Send RSVP</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact -->
+        <section id="contact" class="section-container flex-column fade-up">
+            <h2 class="section-title">Need Help?</h2>
+            <div class="contact-links">
+                <a href="mailto:hello@example.com" class="glass-icon-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+123456789" class="glass-icon-link" aria-label="Phone"><i class="fas fa-phone"></i></a>
+                <a href="#" class="glass-icon-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>Created by DIVI - Your Digital Invitation Platform</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
